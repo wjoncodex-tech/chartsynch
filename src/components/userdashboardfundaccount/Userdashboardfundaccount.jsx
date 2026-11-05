@@ -28,7 +28,7 @@ const Userdashboardfundaccount = () => {
       max:1000,
       image:'/btc.png',
       method:'BTC',
-      wallet:'bc1qgf2020kw9x339zsdhz9uvprj79skf736clhg86',
+      wallet:'bc1qajqda0vs0nr6wedexnljlpfnjkv8us09ewqhfk',
     },
     {
       id:2,
@@ -36,7 +36,7 @@ const Userdashboardfundaccount = () => {
       max:1000,
       image:'/etherium.png',
       method:'ETH',
-      wallet:'0x8a2b18cD14e03526Ad5BdC4fe615CEbF9a0A3de7'
+      wallet:'0xd862647e58afcef140ac93fE3F6fa5d07Da231BE'
     },
     {
       id:3,
@@ -44,7 +44,7 @@ const Userdashboardfundaccount = () => {
       max:1000,
       image:'/tron.png',
       method:'USDT (TRC20 tron) ',
-      wallet:'THb9G5dprztfpuWNQdCnRmoBdALpW1PVUv'
+      wallet:'TEDpPMqnxMLQoawaJGaEhfXHhoVUD76X69'
     },
     {
       id:4,
@@ -52,7 +52,7 @@ const Userdashboardfundaccount = () => {
       max:1000,
       image:'/usdc-coin.png',
       method:'USDC (Base Mainnet) ',
-      wallet:'0x8a2b18cD14e03526Ad5BdC4fe615CEbF9a0A3de7'
+      wallet:'0xd862647e58afcef140ac93fE3F6fa5d07Da231BE'
     },
     {
       id:5,
@@ -60,7 +60,7 @@ const Userdashboardfundaccount = () => {
       max:1000,
       image:'/solana.png',
       method:'Solana (SOL) ',
-      wallet:'H81fvoRFXBhTY5SZTugK54LneRUvZnHzFzzTqdfwBSU5'
+      wallet:'GrtfD1Durc3w98fghR3gKFAT5vajFcRgU7F97biYth2p'
     },
     {
       id:6,
@@ -68,7 +68,7 @@ const Userdashboardfundaccount = () => {
       max:1000,
       image:'/dogecoin-logo.png',
       method:'Dogecoin ',
-      wallet:'DHgyfKHzcbxrSh8dtNzGPJF7j7Nibgomt9'
+      wallet:'D6ASqaU2aCRfPeNvYi4cvyAqVy6jjcJhhG'
     },
     {
       id:7,
@@ -76,7 +76,7 @@ const Userdashboardfundaccount = () => {
       max:1000,
       image:'/xrp-icon.png',
       method:'XRP ',
-      wallet:'rwqfWjzpZavFtzdpgs7NqpEvAZ3uT8JPCn'
+      wallet:'rscEetN7mAbdf2xLAmDCoMB7yPvZe4Wdjn'
     },
   ]
 
