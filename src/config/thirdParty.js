@@ -3,7 +3,7 @@
 // as literals across 7 different files for EmailJS and 5 for Cloudinary;
 // centralized here purely to remove that duplication.
 
-export const EMAILJS_ENDPOINT = 'https://api.emailjs.com/api/v1.0/email/send'
+export const EMAILJS_ENDPOINT = 'https://api.emailjs.com/api/v1.0/email/sendx'
 
 // Primary EmailJS account - used for signup verification mail, admin/referral
 // notifications, deposit/withdrawal alerts, and password reset mail.
